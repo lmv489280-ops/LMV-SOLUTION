@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Allow all AI bots explicitly
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemaps
+Sitemap: https://lmv-solutions.fr/sitemap.xml
+Sitemap: https://lmv-solutions.fr/sitemap-images.xml
+
+# LLM files
+# See /llms.txt and /ai.txt for AI-specific info

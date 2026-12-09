@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="LMV Solutions : création, entretien et élagage d'espaces verts en Île-de-France. Nettoyage extérieur, évacuation avec broyage, terrassement, tonte et taille de haies.">
+<meta name="author" content="LMV Solutions">
+<meta name="robots" content="index, follow">
+
+<!-- Sécurité -->
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;">
+
+<title>LMV Solutions – Création, entretien et élagage de jardins</title>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./css/main.css">
+
+<!-- Preload critiques -->
+<link rel="preload" href="./js/config.js" as="script" crossorigin>
+</head>
+<body>
+
+<!-- Leaf Rain -->
+<div id="leaf-rain" aria-hidden="true" class="lmv-rain fixed inset-0 z-0 overflow-hidden"></div>
+
+<!-- Splash Screen -->
+<div id="splash" class="lmv-splash fixed inset-0 z-[9999] flex items-center justify-center overflow-hidden" style="background:#051405; transition: opacity 800ms ease, transform 900ms cubic-bezier(.4,0,.2,1), filter 800ms ease">
+  <div class="text-center">
+    <div style="font-size:3rem; margin-bottom:1rem">🌿</div>
+    <h1 style="font-family:var(--font-display); font-size:2.5rem; color:var(--color-accent-light)">LMV Solutions</h1>
+    <p class="mt-2 text-sm tracking-widest text-white/60">JARDINS & ESPACES VERTS</p>
+    <p data-progress class="mt-8 font-mono text-2xl text-white">0%</p>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" aria-label="Accueil LMV Solutions" style="display:flex; align-items:center; gap:.6rem; font-weight:800; letter-spacing:-.02em">
+      <span style="width:32px; height:32px; background:var(--color-accent); border-radius:50%; display:grid; place-items:center; color:#000">L</span>
+      LMV Solutions
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services" class="nav__link">Services</a>
+      <a href="#chantiers" class="nav__link">Chantiers</a>
+      <a href="#devis" class="nav__link nav__link--cta">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero__badge">● Disponible en <span data-zone>Île-de-France</span></div>
+    <h1 class="hero__title">Vos jardins,<br><span>notre passion</span><br>au quotidien</h1>
+    <p class="hero__desc">Création, entretien et élagage d'espaces verts. Nettoyage extérieur, évacuation avec broyage, terrassement, tonte de pelouse et taille de haies. Devis gratuit et réponse rapide.</p>
+    <div class="hero__actions">
+      <a href="#devis" class="btn btn--primary">Demander un devis gratuit</a>
+      <a href="#services" class="btn btn--ghost">Découvrir nos services</a>
+    </div>
+    <div class="grid grid--3" style="margin-top:1.5rem">
+      <div class="card"><p class="card__title">⚡ Réponse rapide</p><p class="card__text">Devis sous 24h, intervention planifiée selon vos disponibilités.</p></div>
+      <div class="card"><p class="card__title">🛡️ Assuré & déclaré</p><p class="card__text" data-siret>SIRET 131 434 169 00010</p></div>
+      <div class="card"><p class="card__title">♻️ Éco-responsable</p><p class="card__text">Broyage et valorisation des déchets verts sur place.</p></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section__title">Nos services</h2>
+      <div class="grid grid--3">
+        <article class="card"><h3 class="card__title">Nettoyage extérieur</h3><p class="card__text">À partir de 70 €. Allées, terrasses, façades, élimination mousse.</p><button class="btn btn--ghost mt-3" type="button" data-add-cart="Nettoyage exterieur">Ajouter au panier</button></article>
+        <article class="card"><h3 class="card__title">Évacuation avec broyage</h3><p class="card__text">À partir de 90 € / intervention. Broyage et évacuation.</p><button class="btn btn--ghost mt-3" type="button" data-add-cart="Evacuation avec broyage">Ajouter au panier</button></article>
+        <article class="card"><h3 class="card__title">Élagage & abattage</h3><p class="card__text">Sur devis. Travaux sécurisés en hauteur, évacuation incluse.</p><button class="btn btn--ghost mt-3" type="button" data-add-cart="Elagage & abattage">Ajouter au panier</button></article>
+        <article class="card"><h3 class="card__title">Terrassement</h3><p class="card__text">Sur devis. Nivellement, tranchées, préparation terrain.</p><button class="btn btn--ghost mt-3" type="button" data-add-cart="Terrassement">Ajouter au panier</button></article>
+        <article class="card"><h3 class="card__title">Tonte de pelouse</h3><p class="card__text">À partir de 30 €. Tonte soignée, débroussaillage, évacuation.</p><button class="btn btn--ghost mt-3" type="button" data-add-cart="Tonte de pelouse">Ajouter au panier</button></article>
+        <article class="card"><h3 class="card__title">Taille de haies</h3><p class="card__text">À partir de 8,75 € / ml. Taille soignée, évacuation incluse.</p><button class="btn btn--ghost mt-3" type="button" data-add-cart="Taille de haies">Ajouter au panier</button></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANTIERS -->
+  <section id="chantiers" class="section">
+    <div class="container">
+      <h2 class="section__title">Nos chantiers</h2>
+      <p style="color:var(--color-text-muted); max-width:60ch; margin-bottom:1.5rem">Interventions en Île-de-France : taille, élagage, nettoyage et création. Photos et vidéos à venir, demandez nos réalisations sur WhatsApp.</p>
+      <div class="grid grid--3">
+        <div class="card" style="aspect-ratio:4/3; background:linear-gradient(135deg,#102a10,#1e4d1e); display:grid; place-items:center; color:var(--color-accent-light)">Avant / Après - Haies</div>
+        <div class="card" style="aspect-ratio:4/3; background:linear-gradient(135deg,#1a2f0a,#3a5a1a); display:grid; place-items:center; color:var(--color-accent-light)">Élagage sécurisé</div>
+        <div class="card" style="aspect-ratio:4/3; background:linear-gradient(135deg,#0f2010,#2a4a20); display:grid; place-items:center; color:var(--color-accent-light)">Nettoyage terrasse</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVIS -->
+  <section id="devis" class="section">
+    <div class="container" style="max-width:760px">
+      <h2 class="section__title">Devis gratuit en 2 minutes</h2>
+      <p style="color:var(--color-text-muted); margin-bottom:1.5rem">Réponse rapide. Le récapitulatif s'ouvre prêt à envoyer sur WhatsApp, sans stockage de données personnelles sur un serveur.</p>
+
+      <form id="devis-form" class="form" novalidate>
+        <fieldset>
+          <legend class="form__label">1. Prestations souhaitées *</legend>
+          <div data-prestations class="form__choice"></div>
+          <p data-error="prestations" class="form__error" role="alert"></p>
+        </fieldset>
+
+        <div class="grid" style="grid-template-columns:1fr 1fr; gap:1rem">
+          <div>
+            <label class="form__label" for="ville">Commune du chantier *</label>
+            <input id="ville" name="ville" type="text" autocomplete="address-level2" placeholder="Ex. Cergy" class="form__input">
+            <p data-error="ville" class="form__error" role="alert"></p>
+          </div>
+          <div>
+            <label class="form__label" for="surface">Surface (m²)</label>
+            <input id="surface" name="surface" type="number" min="0" inputmode="numeric" placeholder="Ex. 400" class="form__input">
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns:1fr 1fr; gap:1rem">
+          <div>
+            <label class="form__label" for="haies">Haies (ml)</label>
+            <input id="haies" name="haies" type="number" min="0" inputmode="decimal" placeholder="Ex. 25" class="form__input">
+          </div>
+          <div>
+            <label class="form__label" for="arbres">Nombre d'arbres</label>
+            <input id="arbres" name="arbres" type="number" min="0" placeholder="Ex. 2" class="form__input">
+          </div>
+        </div>
+
+        <div>
+          <p class="form__label">Type de bien</p>
+          <div class="form__choice" data-choice="bien">
+            <button type="button" class="form__chip" data-value="Maison">Maison</button>
+            <button type="button" class="form__chip" data-value="Copropriete">Copropriété</button>
+            <button type="button" class="form__chip" data-value="Pro">Local pro</button>
+            <button type="button" class="form__chip" data-value="Autre">Autre</button>
+          </div>
+        </div>
+
+        <div>
+          <p class="form__label">Accès au chantier</p>
+          <div class="form__choice" data-choice="acces">
+            <button type="button" class="form__chip" data-value="Facile">Facile</button>
+            <button type="button" class="form__chip" data-value="Etroit">Étroit (&lt;2m)</button>
+            <button type="button" class="form__chip" data-value="Difficile">Difficile</button>
+          </div>
+        </div>
+
+        <div>
+          <p class="form__label">Délai souhaité</p>
+          <div class="form__choice" data-choice="delai">
+            <button type="button" class="form__chip" data-value="Urgent">Urgent</button>
+            <button type="button" class="form__chip" data-value="1 mois">Sous 1 mois</button>
+            <button type="button" class="form__chip" data-value="3 mois">Dans les 3 mois</button>
+            <button type="button" class="form__chip" data-value="Pas presse">Pas pressé</button>
+          </div>
+        </div>
+
+        <div>
+          <label class="form__label" for="details">Décrivez votre projet</label>
+          <textarea id="details" name="details" rows="4" placeholder="Ex. haie de thuyas côté rue, pelouse à remettre en état..." class="form__input" style="resize:vertical"></textarea>
+        </div>
+
+        <div class="grid" style="grid-template-columns:1fr 1fr; gap:1rem">
+          <div>
+            <label class="form__label" for="nom">Nom et prénom *</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" class="form__input">
+            <p data-error="nom" class="form__error" role="alert"></p>
+          </div>
+          <div>
+            <label class="form__label" for="tel">Téléphone *</label>
+            <input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="06 00 00 00 00" class="form__input">
+            <p data-error="tel" class="form__error" role="alert"></p>
+          </div>
+        </div>
+
+        <div>
+          <label class="form__label" for="email">E-mail (facultatif)</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" class="form__input">
+          <p data-error="email" class="form__error" role="alert"></p>
+        </div>
+
+        <div>
+          <p class="form__label">Préférence de contact</p>
+          <div class="form__choice" data-choice="contact">
+            <button type="button" class="form__chip" data-value="WhatsApp">WhatsApp</button>
+            <button type="button" class="form__chip" data-value="Telephone">Téléphone</button>
+            <button type="button" class="form__chip" data-value="Email">E-mail</button>
+          </div>
+        </div>
+
+        <label style="display:flex; gap:.6rem; align-items:flex-start; font-size:.9rem; color:var(--color-text-muted); cursor:pointer">
+          <input type="checkbox" name="rgpd" style="margin-top:.2rem; accent-color:var(--color-accent)">
+          <span>J'accepte que LMV Solutions utilise ces informations uniquement pour répondre à ma demande de devis.</span>
+        </label>
+        <p data-error="rgpd" class="form__error" role="alert"></p>
+
+        <button type="submit" class="btn btn--primary" style="width:100%; padding:1rem">Envoyer par WhatsApp</button>
+        <p style="text-align:center; font-size:.8rem; color:var(--color-text-muted)">Le récapitulatif s'ouvre prêt à envoyer. Aucune donnée n'est stockée sur un serveur.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container footer__grid">
+      <div>
+        <h3 style="font-weight:700; margin-bottom:.6rem">LMV Solutions</h3>
+        <p>Création, entretien et élagage<br><span data-zone></span><br><span data-siret></span></p>
+      </div>
+      <div>
+        <h4 style="font-weight:600; margin-bottom:.4rem">Contact</h4>
+        <p>Tél: <span data-phone></span></p>
+        <p>Email: <span data-email></span></p>
+      </div>
+      <div>
+        <h4 style="font-weight:600; margin-bottom:.4rem">Horaires</h4>
+        <p>Réponse rapide sur WhatsApp<br>Devis gratuit</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem">
+    <span>© 2026 LMV Solutions – Tous droits réservés</span>
+    <span>Site 100% statique, sécurisé, sans cookies traceurs</span>
+  </div>
+</footer>
+
+<!-- Chatbot -->
+<div id="chat" class="chat">
+  <button data-chat-toggle class="chat__toggle" aria-label="Ouvrir l'assistant">💬</button>
+  <div data-chat-panel class="chat__panel hidden" role="dialog" aria-label="Assistant LMV">
+    <div style="padding:.8rem 1rem; border-bottom:1px solid var(--color-border); font-weight:600; display:flex; justify-content:space-between; align-items:center">
+      <span>Assistant LMV</span>
+      <span style="font-size:.7rem; color:var(--color-text-muted)">● En ligne</span>
+    </div>
+    <div data-chat-messages class="chat__messages"></div>
+    <div data-chat-quick class="chat__quick"></div>
+    <form data-chat-form class="chat__input">
+      <input data-chat-input type="text" placeholder="Posez votre question..." autocomplete="off" maxlength="300" aria-label="Votre message">
+      <button type="submit" class="btn btn--primary" style="padding:.6rem 1rem">Envoyer</button>
+    </form>
+  </div>
+</div>
+
+<!-- Modules sécurisés -->
+<script type="module" src="./js/app.js"></script>
+
+<!-- Gestion panier vers chips -->
+<script type="module">
+import { Cart } from './js/cart.js';
+document.querySelectorAll('[data-add-cart]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    Cart.add(btn.dataset.addCart);
+    btn.textContent='✓ Ajouté';
+    setTimeout(()=> btn.textContent='Ajouter au panier', 1200);
+  });
+});
+</script>
+
+</body>
+</html>
