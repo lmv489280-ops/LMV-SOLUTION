@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://lmv-solutions.fr/</loc>
+    <image:image>
+      <image:loc>https://lmv-solutions.fr/assets/og-image.jpg</image:loc>
+      <image:title>LMV Solutions - Paysagiste Cergy Val d'Oise</image:title>
+      <image:caption>Élagage, taille de haies, tonte de pelouse en Île-de-France</image:caption>
+    </image:image>
+  </url>
+</urlset>

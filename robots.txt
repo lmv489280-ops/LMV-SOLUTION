@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lmv489280-ops.github.io/LMV-SOLUTION/sitemap.xml
