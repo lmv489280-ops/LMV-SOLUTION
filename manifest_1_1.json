@@ -1,9 +1,0 @@
-{
-  "name": "LMV Solutions - Jardins",
-  "short_name": "LMV",
-  "description": "Creation, entretien et elagage de jardins - Ile-de-France",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#051405",
-  "theme_color": "#000000"
-}
